@@ -13,7 +13,7 @@
   </li>
   <li>Models
     <ul>
-      <li>Placeholder</li>
+      <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Working-with-.3DMF-files>Working with .3DMF files</a></li>
     </ul>
   </li>
   <li>Skeleton
