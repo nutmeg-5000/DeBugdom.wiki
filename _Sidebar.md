@@ -14,11 +14,23 @@
   <li>Terrain
     <ul>
       <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Terrain-subfolder-naming-guide>Naming guide</a></li>
-      <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Itms-(terrain-items-list)>Itms</a></li>
-      <li>Fenc</li>
-      <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/FnNb-(fence-nub-list)>FnNb</a></li>
-      <li>Timg</li>
-      <li>YCrd</li>
+      <li>ALIS</li>
+      <li>ATRB</li>
+      <li>FENC</li>
+      <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/FnNb-(fence-nub-list)>FNNB</a></li>
+      <li>HEDR</li>
+      <li>ITCO</li>
+      <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Itms-(terrain-items-list)>ITMS</a></li>
+      <li>LAYR</li>
+      <li>SPIT</li>
+      <li>SPLN</li>
+      <li>SPLT</li>
+      <li>SPNB</li>
+      <li>SPPT</li>
+      <li>TIMG</li>
+      <li>VCOL</li>
+      <li>XLAT</li>
+      <li>YCRD</li>
     </ul>
   </li>
 </ul>
