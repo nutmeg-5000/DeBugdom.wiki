@@ -1,10 +1,10 @@
-<p><a href=https://github.com/nutmeg-5000/bugdom/wiki/Home>Home</a></p>
-<p>Extracting & recompiling resources</p>
+<p><strong><a href=https://github.com/nutmeg-5000/bugdom/wiki/Home>Home</a></strong></p>
+<p><strong>Extracting & recompiling resources</strong></p>
 <ul>
   <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Extracting-from-Bugdom.Rez>Extracting from Bugdom.Rez</a></li>
   <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Recompiling-Bugdom.Rez>Recompiling Bugdom.Rez</a></li>
 </ul>
-<p>Modifying resources</p>
+<p><strong>Modifying resources</strong></p>
 <ul>
   <li>Images & Sprites
     <ul>
