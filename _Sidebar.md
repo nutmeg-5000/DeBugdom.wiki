@@ -11,6 +11,21 @@
       <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Working-with-.GFX-files>Working with .GFX files</a></li>
     </ul>
   </li>
+  <li>Models
+    <ul>
+      <li>Placeholder</li>
+    </ul>
+  </li>
+  <li>Skeleton
+    <ul>
+      <li>Placeholder</li>
+    </ul>
+  </li>
+  <li>Sounds
+    <ul>
+      <li>Placeholder</li>
+    </ul>
+  </li>
   <li>Terrain
     <ul>
       <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Terrain-subfolder-naming-guide>Naming guide</a></li>
