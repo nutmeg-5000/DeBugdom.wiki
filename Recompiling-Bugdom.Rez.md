@@ -1,1 +1,1 @@
-WIP
+Recompile using [Bugdom_REZ_Compiler.py](https://github.com/nutmeg-5000/bugdom/blob/master/Bugdom_REZ_Compiler.py). Run the script with `python Bugdom_REZ_Compiler.py BugdomData`.
