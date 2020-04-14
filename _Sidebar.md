@@ -14,9 +14,9 @@
   <li>Terrain
     <ul>
       <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Terrain-subfolder-naming-guide>Naming guide</a></li>
-      <li>Itms</li>
+      <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Itms-(terrain-items-list)>Itms</a></li>
       <li>Fenc</li>
-      <li>FnNb</li>
+      <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/FnNb-(fence-nub-list)>FnNb</a></li>
       <li>Timg</li>
       <li>YCrd</li>
     </ul>
