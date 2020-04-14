@@ -1,8 +1,11 @@
 <p><a href=https://github.com/nutmeg-5000/bugdom/wiki/Home>Home</a></p>
-<p>Resources</p>
+<p>Extracting & recompiling resources</p>
 <ul>
-  <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Unpacking-Bugdom.Rez>Unpacking Bugdom.Rez</a></li>
-  <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Repacking-Bugdom.Rez>Repacking Bugdom.Rez</a></li>
+  <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Extracting-from-Bugdom.Rez>Extracting from Bugdom.Rez</a></li>
+  <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Recompiling-Bugdom.Rez>Recompiling Bugdom.Rez</a></li>
+</ul>
+<p>Modifying resources</p>
+<ul>
   <li>Images & Sprites
     <ul>
       <li>Working with .GFX files</li>
@@ -10,12 +13,12 @@
   </li>
   <li>Terrain
     <ul>
-      <li>Meaning behind the subfolder names</li>
-      <li>Itms - terrain items list</li>
-      <li>Fenc - fence list</li>
-      <li>FnNb - fence nub list</li>
-      <li>Timg - extracted tile image data 32x32/16bit</li>
-      <li>YCrd - floor & ceiling Y coords</li>
+      <li>Naming guide</li>
+      <li>Itms</li>
+      <li>Fenc</li>
+      <li>FnNb</li>
+      <li>Timg</li>
+      <li>YCrd</li>
     </ul>
   </li>
 </ul>
