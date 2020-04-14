@@ -1,4 +1,5 @@
 <p><strong><a href=https://github.com/nutmeg-5000/bugdom/wiki/Home>Home</a></strong></p>
+<p><strong><a href=https://github.com/nutmeg-5000/bugdom/wiki/Download-Bugdom>Download Bugdom</a></strong></p>
 <p><strong>Extracting & recompiling resources</strong></p>
 <ul>
   <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Extracting-from-Bugdom.Rez>Extracting from Bugdom.Rez</a></li>
