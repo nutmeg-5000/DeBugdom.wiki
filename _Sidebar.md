@@ -8,12 +8,12 @@
 <ul>
   <li>Images & Sprites
     <ul>
-      <li>Working with .GFX files</li>
+      <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Working-with-.GFX-files>Working with .GFX files</a></li>
     </ul>
   </li>
   <li>Terrain
     <ul>
-      <li>Naming guide</li>
+      <li><a href=https://github.com/nutmeg-5000/bugdom/wiki/Terrain-subfolder-naming-guide>Naming guide</a></li>
       <li>Itms</li>
       <li>Fenc</li>
       <li>FnNb</li>
