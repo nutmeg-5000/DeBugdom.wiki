@@ -8,6 +8,6 @@ _This installer was previously featured publicly on IFD's website. A download is
 
 bugdom.exe requires a registration key to start. Since IFD no longer exists, it is impossible to purchase a new key.
 
-[Reverse engineering Bugdom's key verification](https://web.archive.org/web/20190707065950/http://www.forumcrack.com/viewtopic.php?f=8&t=12575)
+[Guide to reverse engineering Bugdom's key verification](https://web.archive.org/web/20190707065950/http://www.forumcrack.com/viewtopic.php?f=8&t=12575)
 
 _This article is not mine. I have supplied it for educational purposes._
