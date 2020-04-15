@@ -1,5 +1,6 @@
 <p><strong><a href=https://github.com/nutmeg-5000/DeBugdom/wiki/Home>Home</a></strong></p>
 <p><strong><a href=https://github.com/nutmeg-5000/DeBugdom/wiki/Download-Bugdom>Download Bugdom</a></strong></p>
+<p><strong><a href=https://github.com/nutmeg-5000/DeBugdom/wiki/List-of-bugs>List of bugs</a></strong></p>
 <p><strong>Extracting & recompiling resources</strong></p>
 <ul>
   <li><a href=https://github.com/nutmeg-5000/DeBugdom/wiki/Extracting-from-Bugdom.Rez>Extracting from Bugdom.Rez</a></li>
