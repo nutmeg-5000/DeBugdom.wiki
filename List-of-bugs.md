@@ -1,5 +1,7 @@
 This list is a work in progress.
 
+For a quick overview, just compare these two - [Mac level 1](https://youtu.be/VPjpU1YhCCI?t=273) vs [Windows level 1](https://youtu.be/Vmp720kBLBU?t=47). The difference is astonishing.
+
 ## Rendering bugs
 * Transparent textures
   * [Windows](https://i.imgur.com/4mSASPy.png) vs [Mac](https://i.imgur.com/FXzcVck.png)
@@ -11,7 +13,6 @@ This list is a work in progress.
   * [Windows](https://i.imgur.com/3A98vWp.png) vs [Mac](https://i.imgur.com/5vFpVai.png)
 * Tile misalignment
   * [Example](https://i.imgur.com/RgFm1HQ.png)
-* Fence texture misalignment
 * Grid pattern
   * [Example](https://i.imgur.com/Lk7R83d.png)
 * Lens flare
