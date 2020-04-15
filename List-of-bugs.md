@@ -2,6 +2,7 @@ This list is a work in progress.
 
 ## Rendering bugs
 * Transparent textures
+  * PC vs Mac
 * Skybox
 * Particle effects
 * Use of NULL shaders
