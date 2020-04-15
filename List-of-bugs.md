@@ -23,7 +23,7 @@ This list is a work in progress.
 
 ## Movement/control bugs
 * Rolling physics
-  * Something is 
+  * Something is so broken here
 * Honey/lava hopping
   * Holding jump allows the player to hop on honey and lava, where they should sink
 * Water taxi/dragonfly turn speed
