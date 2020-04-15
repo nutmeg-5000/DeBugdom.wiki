@@ -1,1 +1,1 @@
-Extract using [QuickBMS](https://aluigi.altervista.org/quickbms.htm) with the [Budom unpacking script](https://aluigi.altervista.org/bms/bugdom.bms). Run the script with `quickbms.exe bugdom.bms Bugdom.Rez BugdomData`.
+Extract using [QuickBMS](https://aluigi.altervista.org/quickbms.htm) with [bugdom.bms](https://aluigi.altervista.org/bms/bugdom.bms). Run the script with `quickbms.exe bugdom.bms Bugdom.Rez BugdomData`.
