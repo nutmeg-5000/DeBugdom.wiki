@@ -14,9 +14,13 @@ This list is a work in progress.
 * Grid pattern
   * [Example](https://i.imgur.com/Lk7R83d.png)
 * Health bar color
+  * [Windows](https://i.imgur.com/Lk7R83d.png) vs [Mac](https://i.imgur.com/FXzcVck.png)
 * Top/bottom bar height
+  * Mac: 62px top, 60px bottom; Windows: 62px top with bottom 2px covered, 60px bottom stretched to 62px
 
 ## Movement/control bugs
 * Rolling physics
 * Honey/lava hopping
+  * Holding jump allows the player to hop on honey and lava, where they should sink
 * Water taxi/dragonfly turn speed
+  * Turn speed is much too fast on modern processors, likely tied to clock speed
