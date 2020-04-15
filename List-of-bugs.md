@@ -11,8 +11,11 @@ This list is a work in progress.
   * [Windows](https://i.imgur.com/3A98vWp.png) vs [Mac](https://i.imgur.com/5vFpVai.png)
 * Tile misalignment
   * [Example](https://i.imgur.com/RgFm1HQ.png)
+* Fence texture misalignment
 * Grid pattern
   * [Example](https://i.imgur.com/Lk7R83d.png)
+* Lens flare
+  * Not present on Windows
 * Health bar color
   * [Windows](https://i.imgur.com/Lk7R83d.png) vs [Mac](https://i.imgur.com/FXzcVck.png)
 * Top/bottom bar height
@@ -20,6 +23,7 @@ This list is a work in progress.
 
 ## Movement/control bugs
 * Rolling physics
+  * Something is 
 * Honey/lava hopping
   * Holding jump allows the player to hop on honey and lava, where they should sink
 * Water taxi/dragonfly turn speed
