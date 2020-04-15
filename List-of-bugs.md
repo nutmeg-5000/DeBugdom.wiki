@@ -2,11 +2,17 @@ This list is a work in progress.
 
 ## Rendering bugs
 * Transparent textures
-  * PC vs Mac
+  * [Windows](https://i.imgur.com/4mSASPy.png) vs [Mac](https://i.imgur.com/FXzcVck.png)
 * Skybox
+  * [Windows](https://i.imgur.com/Lk7R83d.png) vs [Mac](https://i.imgur.com/eCYxhuB.png)
 * Particle effects
+  * [Example](https://i.imgur.com/CfHRcFd.png)
 * Use of NULL shaders
-* Grid texture
+  * [Windows](https://i.imgur.com/3A98vWp.png) vs [Mac](https://i.imgur.com/5vFpVai.png)
+* Tile misalignment
+  * [Example](https://i.imgur.com/RgFm1HQ.png)
+* Grid pattern
+  * [Example](https://i.imgur.com/Lk7R83d.png)
 * Health bar color
 * Top/bottom bar height
 
