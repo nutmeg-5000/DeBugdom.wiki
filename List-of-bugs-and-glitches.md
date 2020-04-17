@@ -26,6 +26,8 @@ For a quick overview, just compare these two - [Mac level 1](https://youtu.be/VP
 
 \*These appear to depend on hardware. They can be fixed with a wrapper like [GLDirect](https://sourceforge.net/projects/gldirect/), but this may result in severe frame drops (and breaks fog).
 
+It appears they may be fixed with a newer version of Quesa, but the game breaks when trying to load some models (see [this thread](https://sourceforge.net/p/quesa/bugs/72/), by the actual porter himself!)
+
 ## Movement/control bugs
 * Rolling physics
   * Something is so broken here
