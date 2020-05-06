@@ -1,6 +1,6 @@
 ## Bugdom download
 
-[Download IFD's Bugdom Installer here](https://mega.nz/#!Q94WHYLb!TWBTbkeFiJ6KXQxbqZKzVU3HD1tNNSO30wyvMUgV8Nk)
+[Download IFD's Bugdom Installer here](http://web.archive.org/web/20160305032147/http://www.trueconspiracies.net/pub/win/bugdom_install.exe)
 
 _This installer was previously featured publicly on IFD's website. A download is provided here for archival purposes._
 
