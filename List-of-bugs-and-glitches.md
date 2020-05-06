@@ -7,6 +7,8 @@ For a quick overview, just compare these two - [Mac level 1](https://youtu.be/VP
   * [Windows](https://i.imgur.com/4mSASPy.png) vs [Mac](https://i.imgur.com/FXzcVck.png)
 * Skybox*
   * [Windows](https://i.imgur.com/Lk7R83d.png) vs [Mac](https://i.imgur.com/eCYxhuB.png)
+* Ground texture mipmapping
+  * Not present on Windows
 * Particle effects
   * [Example](https://i.imgur.com/CfHRcFd.png)
 * Use of NULL shaders
