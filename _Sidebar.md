@@ -28,9 +28,8 @@
       <li>Placeholder</li>
     </ul>
   </li>
-  <li>Terrain
+  <li>Terrain <a href=https://github.com/nutmeg-5000/DeBugdom/wiki/Terrain-subfolder-naming-guide>(Naming guide)</a>
     <ul>
-      <li><a href=https://github.com/nutmeg-5000/DeBugdom/wiki/Terrain-subfolder-naming-guide>Naming guide</a></li>
       <li>ALIS</li>
       <li>ATRB</li>
       <li>FENC</li>
